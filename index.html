@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Quequito 💙</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #f5f8fc;
+  color: #243b5a;
+  text-align: center;
+}
+
+header {
+  padding: 65px 20px 45px;
+  background: #dceafa;
+}
+
+h1 {
+  font-size: 55px;
+  margin: 10px 0;
+  color: #345b89;
+}
+
+h2 {
+  color: #345b89;
+}
+
+p {
+  line-height: 1.8;
+}
+
+button {
+  background: #527ba9;
+  color: white;
+  border: none;
+  padding: 13px 23px;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+section {
+  padding: 35px 18px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px #b8c9dc55;
+}
+
+.cover-photo {
+  max-width: 330px;
+  margin: 25px auto;
+}
+
+.photo {
+  background: #e5edf7;
+  border-radius: 14px;
+  overflow: hidden;
+  min-height: 190px;
+  display: grid;
+  place-items: center;
+  color: #527ba9;
+}
+
+.photo img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.placeholder {
+  padding: 25px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.letter {
+  display: none;
+  text-align: left;
+  white-space: pre-line;
+  line-height: 1.9;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  margin-top: 18px;
+}
+
+#countdown {
+  font-size: 23px;
+  color: #345b89;
+  font-weight: bold;
+  margin: 20px;
+}
+
+footer {
+  padding: 30px;
+  color: #527ba9;
+}
+
+@media (max-width: 500px) {
+  h1 { font-size: 45px; }
+  .gallery { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <p>Un regalito hecho con mucho cariño 💙</p>
+  <h1>2027</h1>
+  <h2>Y es contigo</h2>
+
+  <div class="cover-photo photo">
+    <img src="foto1.jpg"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+    <div class="placeholder" style="display:none">
+      Aquí va nuestra foto de los labios 💙
+    </div>
+  </div>
+
+  <p>Para mi Quequito 🐒</p>
+  <a href="#regalos">
+    <button>Abrir el regalo 💌</button>
+  </a>
+</header>
+
+<section id="regalos">
+  <h2>Un poquito de nosotros</h2>
+  <p>Algunos recuerditos que quiero guardar siempre. 💙</p>
+
+  <div class="gallery">
+    <div class="photo">
+      <img src="foto2.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+      <div class="placeholder" style="display:none">Nuestra foto 2</div>
+    </div>
+    <div class="photo">
+      <img src="foto3.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+      <div class="placeholder" style="display:none">Nuestra foto 3</div>
+    </div>
+    <div class="photo">
+      <img src="foto4.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+      <div class="placeholder" style="display:none">Nuestra foto 4</div>
+    </div>
+    <div class="photo">
+      <img src="foto5.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+      <div class="placeholder" style="display:none">Nuestra foto 5</div>
+    </div>
+    <div class="photo">
+      <img src="foto6.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+      <div class="placeholder" style="display:none">Nuestra foto 6</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>💌 Antes de que se acabe el año</h2>
+    <p>Mi cartita de 2026</p>
+    <button onclick="mostrarCarta('carta2026')">
+      Abrir carta de 2026
+    </button>
+
+    <div class="letter" id="carta2026">
+Este año han pasado miles de cosas pero entre todas esas mi favorita fue haberte encontrado ya que hicistes que mi año no fuera aburrido tambien aprendi una cosa nueva que me gusta que es escucharte hablar ,amo escucharte contandome tu dia,lo que te paso la otra vez,algo de tu familia,que vas a hacer, lo que te gusta aunque ya me lo hayas dicho un millon de veces pero no me molesta volver a escucharlo ya que nunca me cansaría de volverte a conocer una y mil veces. Sos algo maravilloso quequito aunque a veces te estresas por tu futuro solo te quiero decir que todo depende de dios,confia en el porque yo estoy segura que debe de tenerte unos planes maravillosos el sabe lo que hace,tiamu quequito mio. Tiamu mas que ayer y mucho menos que mañana.💙
+
+Con cariño,
+Anabelita 💙
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>💙 Mi primera carta de 2027</h2>
+    <p>Esta cartita tiene que esperar hasta el primero de enero.</p>
+
+    <div id="countdown"></div>
+
+    <p id="aviso">Todavía no es momento de abrirla. 🥺</p>
+
+    <button id="boton2027" style="display:none"
+      onclick="mostrarCarta('carta2027')">
+      Abrir mi carta de 2027 💌
+    </button>
+
+    <div class="letter" id="carta2027">
+Este año quiero quedarme a tu lado y vivir muchas experiencias juntos quiero amarte y demostrarte todo mi cariño,quiero verte cumplir cada logro tuyo y estar para ti siempre que me necesites,quiero verte crecer y demostrarte que no me ire y me quedare si es que tu me lo permites ,sos todo lo que quiero por eso nunca me cansare de elegirte a ti cómo mi novio y espero que tu tampoco de mi,ya se acabo el año pero yo aun recuerdo el primer besito que me distes que fue en la frente,tiamu mi quequito bello,muchas gracias por quedarte. Te debo un besito pronto te lo pagaré con intereses. 💙
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>Tres planes para 2027 ✨</h2>
+    <p>1. Pintar juntos 🎨</p>
+    <p>2. Ir a pumples 💙</p>
+    <p>3. Amarnos 🐒</p>
+  </div>
+</section>
+
+<footer>
+  Hecho con mucho cariño para Quequito. 💙
+  <p>De tu Anabelita.</p>
+</footer>
+
+<script>
+function mostrarCarta(id) {
+  const carta = document.getElementById(id);
+  carta.style.display =
+    carta.style.display === "block" ? "none" : "block";
+}
+
+const fechaApertura = new Date("2027-01-01T00:00:00-06:00");
+
+function actualizarCuenta() {
+  const ahora = new Date();
+  const diferencia = fechaApertura - ahora;
+
+  if (diferencia <= 0) {
+    document.getElementById("countdown").textContent =
+      "¡Ya llegó nuestro 2027! 💙";
+    document.getElementById("aviso").textContent =
+      "¡Ya puedes abrir tu cartita!";
+    document.getElementById("boton2027").style.display =
+      "inline-block";
+    return;
+  }
+
+  const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+  const horas = Math.floor((diferencia / (1000 * 60 * 60)) % 24);
+  const minutos = Math.floor((diferencia / (1000 * 60)) % 60);
+  const segundos = Math.floor((diferencia / 1000) % 60);
+
+  document.getElementById("countdown").textContent =
+    dias + " días " + horas + " h " +
+    minutos + " min " + segundos + " s";
+}
+
+actualizarCuenta();
+setInterval(actualizarCuenta, 1000);
+</script>
+
+</body>
+</html>
